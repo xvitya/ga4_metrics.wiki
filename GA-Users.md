@@ -1,0 +1,4 @@
+SELECT  HLL_COUNT.EXTRACT(HLL_COUNT.INIT(user_pseudo_id,14))
+FROM `bigquery-analytics-184107.analytics_327072251.events_*`
+WHERE _TABLE_SUFFIX BETWEEN '20240130' AND '20240210'
+AND is_active_user
